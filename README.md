@@ -1,5 +1,5 @@
 # DutchOS_OFFICIAL_OTA
-Official Over-The-Air (OTA) update server and releases for DutchOS 14 (Android 14) on Samsung Galaxy A5 &amp; A7 (2017) (a5y17lte / a7y17lte).
+Official Over-The-Air (OTA) update server and releases for DutchOS 14 (Android 14) on Samsung Galaxy A5 &amp; A7 (2017) (a5y17lte / a7y17lte).  **(Not important)**
 # DutchOS Official OTA 🇳🇱
 
 Official Over-The-Air (OTA) update repository and release archive for **DutchOS 14** (Android 14), built for the **Samsung Galaxy A5 (2017)** and **Galaxy A7 (2017)** (`a5y17lte` / `a7y17lte`).
@@ -11,8 +11,8 @@ Official Over-The-Air (OTA) update repository and release archive for **DutchOS 
 * **NikGApps Core Ready:** Clean and minimal Google services support without bloatware.
 
 ## 📱 Supported Devices
-* Samsung Galaxy A5 (2017) (`SM-A520F` / `a5y17lte`)
-* Samsung Galaxy A7 (2017) (`SM-A720F` / `a7y17lte`)
+* **Samsung Galaxy A5 (2017)** (`SM-A520F` / `a5y17lte`)
+* **Samsung Galaxy A7 (2017)** (`SM-A720F` / `a7y17lte`)
 
 ## 🔄 How OTA Updates Work
 Devices running **DutchOS 14** automatically check [`a7y17lte.json`](a7y17lte.json) for new releases via **Settings > System > Updater**.
