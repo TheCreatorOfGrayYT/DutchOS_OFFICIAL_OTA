@@ -21,4 +21,8 @@ Devices running **DutchOS 16** automatically check [`a7y17lte.json`](a7y17lte.js
 3. Flash the ZIP file and reboot your system.
 
 ## Help the Creator of DutchOS
-* Help the creator of the Operating System's, ELOS (PSV OS, aka Electronic Linux Operating System), EAOS and EWOS (DutchOS, aka Electronic Android Operating System and NextOS, aka Electronic Windows Operating System), at URL: **HTTPS://youtube.com/@KryonixPlaysCountries**.
+
+Support the creator of the operating systems **ELOS** (*PSV OS*, Electronic Linux Operating System), **EAOS** (*DutchOS*, Electronic Android Operating System), and **EWOS** (*NextOS*, Electronic Windows Operating System) on YouTube:
+
+* ▶️ **[KryonixPlaysCountries on YouTube](https://youtube.com/@KryonixPlaysCountries)**
+
