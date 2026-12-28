@@ -1,5 +1,3 @@
-# DutchOS_OFFICIAL_OTA
-Official Over-The-Air (OTA) update server and releases for DutchOS 16 (Android 16) on Samsung Galaxy A5 &amp; A7 (2017) (a5y17lte / a7y17lte).  **(Not important)** *YOU CAN SKIP THIS PART*
 # DutchOS Official OTA 🇳🇱
 
 Official Over-The-Air (OTA) update repository and release archive for **DutchOS 16** (Android 16 Baklava), built for the **Samsung Galaxy A5 (2017)** and **Galaxy A7 (2017)** (`a5y17lte` / `a7y17lte`).
@@ -21,5 +19,6 @@ Devices running **DutchOS 16** automatically check [`a7y17lte.json`](a7y17lte.js
 1. Download the latest `DutchOS_16_Rev1_a5y17lte_a7y17lte.zip` from the [Releases](../../releases) page.
 2. Boot your device into **OrangeFox**.
 3. Flash the ZIP file and reboot your system.
-## Help the Creator of DutchOS
 
+## Help the Creator of DutchOS
+* Help the creator of the Operating System's, ELOS (PSV OS, aka Electronic Linux Operating System), EAOS and EWOS (DutchOS, aka Electronic Android Operating System and NextOS, aka Electronic Windows Operating System), at URL: **HTTPS://youtube.com/@KryonixPlaysCountries**.
