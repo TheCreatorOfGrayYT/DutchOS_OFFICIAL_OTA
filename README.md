@@ -1,8 +1,9 @@
 # DutchOS_OFFICIAL_OTA
-Official Over-The-Air (OTA) update server and releases for DutchOS 14 (Android 14) on Samsung Galaxy A5 &amp; A7 (2017) (a5y17lte / a7y17lte).  **(Not important)**
+Official Over-The-Air (OTA) update server and releases for DutchOS 16 (Android 16) on Samsung Galaxy A5 &amp; A7 (2017) (a5y17lte / a7y17lte).  **(Not important)** **YOU CAN SKIP THIS PART ^
+                                             |
 # DutchOS Official OTA 🇳🇱
 
-Official Over-The-Air (OTA) update repository and release archive for **DutchOS 14** (Android 14), built for the **Samsung Galaxy A5 (2017)** and **Galaxy A7 (2017)** (`a5y17lte` / `a7y17lte`).
+Official Over-The-Air (OTA) update repository and release archive for **DutchOS 16** (Android 16 Baklava), built for the **Samsung Galaxy A5 (2017)** and **Galaxy A7 (2017)** (`a5y17lte` / `a7y17lte`).
 
 ## ✨ Features (DutchOS 16 Rev 1)
 * **Android 16 Base:** Lightweight, fast, and optimized for Exynos 7880 devices.
